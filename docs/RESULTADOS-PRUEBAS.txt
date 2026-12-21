@@ -1,14 +1,23 @@
 test_approval_consumed_and_stage_progresses (test_policy.PolicyTests.test_approval_consumed_and_stage_progresses) ... ok
 test_changed_brief_invalidates_grant (test_policy.PolicyTests.test_changed_brief_invalidates_grant) ... ok
 test_cost_flag_and_model_required (test_policy.PolicyTests.test_cost_flag_and_model_required) ... ok
+test_cross_process_only_one_can_consume (test_policy.PolicyTests.test_cross_process_only_one_can_consume) ... ok
 test_demo_completes_without_deployment (test_policy.PolicyTests.test_demo_completes_without_deployment) ... ok
-test_demo_never_authorizes_live (test_policy.PolicyTests.test_demo_never_authorizes_live) ... ok
 test_failed_live_attempt_consumes_grant (test_policy.PolicyTests.test_failed_live_attempt_consumes_grant) ... ok
 test_five_custom_agents_and_network_disabled (test_policy.PolicyTests.test_five_custom_agents_and_network_disabled) ... ok
+test_identity_requires_secret_and_cannot_replace_name (test_policy.PolicyTests.test_identity_requires_secret_and_cannot_replace_name) ... ok
+test_inflight_disallows_new_approval_and_execution (test_policy.PolicyTests.test_inflight_disallows_new_approval_and_execution) ... ok
+test_invalid_init_and_no_overwrite (test_policy.PolicyTests.test_invalid_init_and_no_overwrite) ... ok
+test_mode_immutable_after_demo_stage (test_policy.PolicyTests.test_mode_immutable_after_demo_stage) ... ok
+test_modes_immutable_both_directions (test_policy.PolicyTests.test_modes_immutable_both_directions) ... ok
 test_no_api_key_blocks (test_policy.PolicyTests.test_no_api_key_blocks) ... ok
 test_no_approval (test_policy.PolicyTests.test_no_approval) ... ok
+test_private_state_permissions (test_policy.PolicyTests.test_private_state_permissions) ... ok
+test_qa_blocks_real_stage_and_requires_new_human_approval (test_policy.PolicyTests.test_qa_blocks_real_stage_and_requires_new_human_approval) ... ok
+test_qa_fail_closed (test_policy.PolicyTests.test_qa_fail_closed) ... ok
+test_secret_not_stored_in_plain_text (test_policy.PolicyTests.test_secret_not_stored_in_plain_text) ... ok
 
 ----------------------------------------------------------------------
-Ran 9 tests in 0.009s
+Ran 18 tests in 1.967s
 
 OK

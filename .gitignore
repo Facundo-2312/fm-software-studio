@@ -5,3 +5,7 @@
 __pycache__/
 *.pyc
 .fm-runs/
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
