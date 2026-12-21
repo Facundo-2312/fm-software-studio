@@ -1,0 +1,12 @@
+# Configuración de proyecto local: revisar diferencias antes de confiar en él.
+approval_policy = "never"
+sandbox_mode = "workspace-write"
+[sandbox_workspace_write]
+network_access = false
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 3
+[features]
+apps = false
+plugins = false
+request_permissions_tool = false

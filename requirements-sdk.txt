@@ -1,0 +1,2 @@
+openai-agents
+# Instalar únicamente tras autorización; fijar una versión validada antes de activar live.

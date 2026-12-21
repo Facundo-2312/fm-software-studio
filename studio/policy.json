@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "roles": [
+    "coordinador",
+    "analista",
+    "arquitecto",
+    "desarrollador",
+    "qa"
+  ],
+  "stages": [
+    {
+      "id": "plan",
+      "role": "coordinador",
+      "goal": "Proponer alcance, backlog y criterios de aprobación"
+    },
+    {
+      "id": "requirements",
+      "role": "analista",
+      "goal": "Producir especificación funcional y criterios de aceptación"
+    },
+    {
+      "id": "design",
+      "role": "arquitecto",
+      "goal": "Proponer arquitectura, contratos y plan técnico"
+    },
+    {
+      "id": "implementation",
+      "role": "desarrollador",
+      "goal": "Proponer implementación; ejecutar código solo por una sesión Codex autorizada"
+    },
+    {
+      "id": "review",
+      "role": "qa",
+      "goal": "Revisar evidencias y riesgos; no aprobar producción"
+    },
+    {
+      "id": "release_plan",
+      "role": "coordinador",
+      "goal": "Consolidar entregables y checklist de preparación; no desplegar"
+    }
+  ],
+  "max_input_chars": 24000,
+  "max_output_tokens": 1800,
+  "max_turns": 1
+}

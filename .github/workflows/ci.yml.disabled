@@ -1,0 +1,15 @@
+# Plantilla inactiva. Renombrar a ci.yml solo con autorización de uso de Actions.
+name: Checks FM Studio
+on:
+  workflow_dispatch:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tests offline
+        run: python3 -m unittest discover -s tests -v

@@ -1,0 +1,14 @@
+test_approval_consumed_and_stage_progresses (test_policy.PolicyTests.test_approval_consumed_and_stage_progresses) ... ok
+test_changed_brief_invalidates_grant (test_policy.PolicyTests.test_changed_brief_invalidates_grant) ... ok
+test_cost_flag_and_model_required (test_policy.PolicyTests.test_cost_flag_and_model_required) ... ok
+test_demo_completes_without_deployment (test_policy.PolicyTests.test_demo_completes_without_deployment) ... ok
+test_demo_never_authorizes_live (test_policy.PolicyTests.test_demo_never_authorizes_live) ... ok
+test_failed_live_attempt_consumes_grant (test_policy.PolicyTests.test_failed_live_attempt_consumes_grant) ... ok
+test_five_custom_agents_and_network_disabled (test_policy.PolicyTests.test_five_custom_agents_and_network_disabled) ... ok
+test_no_api_key_blocks (test_policy.PolicyTests.test_no_api_key_blocks) ... ok
+test_no_approval (test_policy.PolicyTests.test_no_approval) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.009s
+
+OK
